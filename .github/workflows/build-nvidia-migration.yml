@@ -34,7 +34,7 @@ jobs:
         run: python3 -m unittest discover -s tests -p test_nvidia_migration.py
 
       - name: Build Custom Image
-        uses: blue-build/github-action@v1.14.0
+        uses: blue-build/github-action@v1.14.1
         with:
           recipe: nvidia-migration.yml
           cli_version: v0.9.42
