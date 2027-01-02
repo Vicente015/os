@@ -98,11 +98,6 @@ modules:
           - org.gnome.Logs
           - io.missioncenter.MissionCenter
           - app.devsuite.Manuals
-        remove:
-          - org.gnome.eog
-          - org.gnome.Totem
-          - org.gnome.Evince
-          - com.visualstudio.code
       - scope: user
         notify: true
         repo:
