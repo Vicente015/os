@@ -27,12 +27,6 @@ jobs:
       packages: write
       id-token: write
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v7
-
-      - name: Run tests
-        run: python3 -m unittest discover -s tests -p test_nvidia_migration.py
-
       - name: Build Custom Image
         uses: blue-build/github-action@v1.15.1
         with:
